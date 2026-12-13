@@ -1,1 +1,1 @@
-﻿prioridad_por_defecto=baja
+﻿prioridad_por_defecto=alta
